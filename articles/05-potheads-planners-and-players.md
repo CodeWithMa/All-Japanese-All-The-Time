@@ -23,7 +23,7 @@ Behold! The following paths of achievement (or lack thereof): the pothead, the p
 
 Problems: Single, discrete point — a fantasy, a dream — which is a good start, but no path, no granularity, no action, no nothing.
 
-![Pothead model: a goal without a path](assets/images/Pasted%20image%2020250810182319.avif)
+![Pothead model: a goal without a path](../assets/images/Pasted%20image%2020250810182319.avif)
 
 Big Dream, but nothing gets done. Not a single, bleeping thing. Potheads are also known as **pipe dreamers.**
 
@@ -31,7 +31,7 @@ Big Dream, but nothing gets done. Not a single, bleeping thing. Potheads are als
 
 Problems: Has goal (point) and path (line), but the path lacks granularity and elasticity. It is **conceptually beautiful and perfectly smooth, but unworkable** except under perfect (i.e. rarely fulfilled) conditions. The planner’s inability to stay on the line is frequently a cause of stress, pain and ultimately failure.
 
-![Planner model: a smooth, rigid path to the goal](assets/images/Pasted%20image%2020250810182407.avif)
+![Planner model: a smooth, rigid path to the goal](../assets/images/Pasted%20image%2020250810182407.avif)
 
 There is a harsh, rigid, continuous plan. Every deviation from this plan leads to harder sanctions and self-flagellation. In most cases, the sheer physical and emotional plan causes the planner to quit altogether. Planners are also known as **perfectionists.**
 
@@ -48,7 +48,7 @@ There is a harsh, rigid, continuous plan. Every deviation from this plan leads t
 - The player does not allow “imperfections” and deviations to perturb her. **She accepts deviations, and then corrects or even exploits them**.
 - The player may often actively seek new, advantageous deviations through playful experiments. She’s in it for the ride.
 
-![Player model: individual choices form a trend without a fixed line](assets/images/Pasted%20image%2020250810182626.avif)
+![Player model: individual choices form a trend without a fixed line](../assets/images/Pasted%20image%2020250810182626.avif)
 
 To repeat the text in the diagram (just in case):
 
@@ -73,7 +73,7 @@ When you touch something hot, you feel pain: this is your body trying to save yo
 
 ## Be A Player: Poke Dots Into Reality. There Is No Line
 
-![The player’s path is made of dots, not a line](assets/images/Pasted%20image%2020250810182925.avif)
+![The player’s path is made of dots, not a line](../assets/images/Pasted%20image%2020250810182925.avif)
 
 As you read this website, I do not want you to follow my advice. I do not want you to take my advice. I want you to _**use**_ my advice. You cannot be me, nor would you want to. You can be much better than that. Much better. You will be faced with situations that I never faced; you may have preferences that I do not. Follow my trend — I think I offer a good one — but **pick your own points: there is no line.**  
 [Case in point: my least favorite type of question is “how many kanji/sentences should I do per day”? As many as you pleasantly and consistently can. Stop asking to be commanded (ironically enough, if you were to stop asking to be commanded because of that last sentence, you would in fact be obeying a command…but anyhoo). Do what you want. Try a few “points” and see which ones work for you.]
@@ -96,7 +96,7 @@ A large org can make 10 million good things, but if it makes a mistake, it now h
 
 All of which explains why [big companies](https://web.archive.org/web/20220308100225/http://www.paulgraham.com/boss.html) keep buying up little ones — the little ones are able to think and twist and spin and pivot and maneuver and act and react and fail and deviate and correct and exploit far better and far faster. A big company is just happy to be alive and walking straight. A big company _has_ to kill its creativity, because creativity is all these messy points and a big company wants — needs — a perfect, straight line. When working at full scale, a big company cannot safely and continuously invent and refine cool processes, it can only execute them. Even the great Sony purchases more of its technology than meets the consumer eye, despite having 100,000 incredibly smart employees and dedicated R&D labs.
 
-And that, my war-oriented friends, also explains why a regular army can essentially never win against [guerilla tactics](https://web.archive.org/web/20220308100225/http://bit.ly/7JZ39M). The flexibility and speed of adaptation does not even compare. Guerilla tactics are why America has a President and not a Queen, why Mao came to rule China, why Vietnam is a single country, why I can live wherever I want in Kenya, why even Alexander the Great and Napoleon got royally pwned (in Afghanistan and Russia, respectively) and why an AJATTeer can absolutely d-e-s-t-r-o-y someone who depended on Japanese classes. Because **even if the raw AJATT process weren’t better, the meta-process — make it fun, iterate lots, [fail lots](06-aim-to-fail) and tweak to win — is virtually indestructible.**
+And that, my war-oriented friends, also explains why a regular army can essentially never win against [guerilla tactics](https://web.archive.org/web/20220308100225/http://bit.ly/7JZ39M). The flexibility and speed of adaptation does not even compare. Guerilla tactics are why America has a President and not a Queen, why Mao came to rule China, why Vietnam is a single country, why I can live wherever I want in Kenya, why even Alexander the Great and Napoleon got royally pwned (in Afghanistan and Russia, respectively) and why an AJATTeer can absolutely d-e-s-t-r-o-y someone who depended on Japanese classes. Because **even if the raw AJATT process weren’t better, the meta-process — make it fun, iterate lots, [fail lots](06-aim-to-fail.md) and tweak to win — is virtually indestructible.**
 
 This is also why **[school sucks for learning](https://web.archive.org/web/20220308100225/http://www.alljapaneseallthetime.com/blog/classes-suck), because it kills your maneuverability in order to get you to follow someone else’s plan that’s easier to grade**. Schools couldn’t give a pygmy shrew’s buttocks whether you learn or not; they’re just happy to be alive and walking straight. Schools just want you to look good, sit still and shut up so they can push you down the conveyor belt and yell out “next!”. They may not be intentionally callous, but they certainly end up being about as warm as Ann Coulter on a December evening in Minnesota (Minne-freaking-sota winters…oh my gosh…MOMMY, WHY DOES IT HURT MY LUNGS WHEN I BREATHE? And why do shrill, somewhat racist, slightly anti-Semitic women…turn me on? It’s like: “if you wanna get with me, Khatzumoto, you have to alter my fundamental beliefs about humanity! *Diagonal* *Finger* *Snap*!”). Good for the school. Not good for you.
 

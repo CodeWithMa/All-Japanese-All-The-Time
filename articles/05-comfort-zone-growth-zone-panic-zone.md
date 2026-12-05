@@ -18,7 +18,7 @@ Don’t get me wrong: if you have someone there in your life who’s constantly 
 
 But I can’t work like that — not independently. And I know you can’t, either. And I don’t want to live with fear, violence and coercion. Indeed, as soon as the apparatus of violence/fear/coercion is removed, many (former) sportsmen and soldiers become, well, fat people with lots of funny stories to tell about the good old days. And many former students become, well, fat people who used to know calculus.
 
-![A thin growth zone separates the inner comfort zone from the outer panic zone](assets/images/Pasted%20image%2020230801111721.webp)
+![A thin growth zone separates the inner comfort zone from the outer panic zone](../assets/images/Pasted%20image%2020230801111721.webp)
 
 We who speak English natively — and are therefore participating in the same wider society — have probably had some degree of ASM culturally ingrained in us; we’ve been indoctrinated pretty well. That’s why you and I have had so much trouble doing things you otherwise want to do — like acquire some form of knowledge or skill, or produce some kind of product or performance.
 
@@ -32,7 +32,7 @@ OK, let’s review. Simplistic cultural generalizations aside, here’s the deal
 - Growth Zone → Enjoyment Zone (aka The True Comfort Zone)
 - Panic Zone → Panic Zone (aka Pain Zone)
 
-![The zones relabeled from center outward as boredom, enjoyment, and panic](assets/images/Pasted%20image%2020230801111743.webp)
+![The zones relabeled from center outward as boredom, enjoyment, and panic](../assets/images/Pasted%20image%2020230801111743.webp)
 
 I don’t like this “no pain, no gain” crap. And we don’t need it. Comfort and growth are not mutually exclusive. Discomfort and growth are not the same thing — if they were, people with ill-fitting shoes would be the happiest, most successful, most productive in the world ![;)](https://web.archive.org/web/20100526154358im_/http://www.alljapaneseallthetime.com/blog/wp-includes/images/smilies/icon_wink.gif) . Growth feels good. Or, at least, it can. **Amateurs don’t fail to get good because they stay in their “comfort” zone,** they fail to get good because either:
 
@@ -48,7 +48,7 @@ Set [appearance/situational/environmental goals](https://web.archive.org/web/201
 
 **You don’t have to run tomorrow morning. You just have to have your shoes on and be standing outside.** You don’t have to eat healthy food, you just have to have (only) healthy food in your house. Once you’ve fulfilled the situational goal, you can go back inside to eat potato chips (oh, wait…none in the house — better run to the grocery store to get some) and watch _Robot Chicken_ (oh wait, I only have Japanese versions…) if you want.
 
-![A balance scale illustrates how situational goals make the desired action more likely](assets/images/Pasted%20image%2020230801111807.webp)
+![A balance scale illustrates how situational goals make the desired action more likely](../assets/images/Pasted%20image%2020230801111807.webp)
 
 You may think just “being there”, standing outside with your shoes on, doesn’t do anything, and doesn’t achieve anything. And you’re right. But you’re also wrong. Because by being there you have done some incredibly profound scale-tipping — **you have made it easier to do something, than to not do it**. You have turned an uphill mountain hike into a playful, downward slide. You are now working with gravity, instead of against it.
 
