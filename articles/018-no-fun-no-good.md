@@ -10,7 +10,7 @@ It turns out that all these things and many more enjoyable activities in life us
 
 If you lack certain strengths or have a lot of weaknesses, then **exploit your weaknesses for the purpose of learning Japanese**. If you like playing video games, watching movies or even playing sports, simply make sure you do all those things in Japanese and/or with Japanese people (I played with a soccer team made up entirely of Japanese students plus me; too bad I don’t like soccer). You could go running and play Japanese music while you do it…there’s enough stuff out there for all your tastes.
 
-This all sounds like a game, and it is, but at its core, it’s also about responsibility. There neither time nor room here to blame [classes for sucking](014-classes-suck.md), teachers for boring lessons or classmates for being stupid and dragging you down. Even though all that may be true, you are responsible for making sure you enjoy yourself while learning Japanese. No one else is.
+This all sounds like a game, and it is, but at its core, it’s also about responsibility. There neither time nor room here to blame [classes for sucking](017-classes-suck.md), teachers for boring lessons or classmates for being stupid and dragging you down. Even though all that may be true, you are responsible for making sure you enjoy yourself while learning Japanese. No one else is.
 
 There is no such thing as something being “boring but effective”. There are no “language-learning vegetables” that taste bad but that you have to eat because they’re good for you; classes have been peddling that lie for years. Of course you may need to go out of your way to learn Japanese, but if the methods you’re using bore you, then those methods need to go.
 

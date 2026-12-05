@@ -64,7 +64,7 @@ No thinking. No worrying. No deadlines. No pride. No shame. Just sound and sight
 What are the organs of sound and sight?\
 Ears and eyes and (later — having built up your ear and eye skills) mouth. There’s a reason we call a language a “tongue”, rather than a “mind”.
 
-If you want to “own” a language, if you want to “become” a language, and even if [you’re just a beginner and it all seems impossible](020-there-was-a-time-when.md), or [you’re an intermediate and it all seems interminable](https://web.archive.org/web/20220519154552/http://www.alljapaneseallthetime.com/blog/the-eternal-sorrow-of-the-intermediate-learner-%E2%80%9Care-we-there-yet%E2%80%9D-syndrome), or your advanced and it all seems (what does it seem like? unimprovable?)…You don’t need fear, and you don’t need worry and you don’t even need complex, newfangled methods.
+If you want to “own” a language, if you want to “become” a language, and even if [you’re just a beginner and it all seems impossible](023-there-was-a-time-when.md), or [you’re an intermediate and it all seems interminable](https://web.archive.org/web/20220519154552/http://www.alljapaneseallthetime.com/blog/the-eternal-sorrow-of-the-intermediate-learner-%E2%80%9Care-we-there-yet%E2%80%9D-syndrome), or your advanced and it all seems (what does it seem like? unimprovable?)…You don’t need fear, and you don’t need worry and you don’t even need complex, newfangled methods.
 
 **All you need are sight and sound.** All you need are your ears and eyes.
 
@@ -90,7 +90,7 @@ Have fun, have laughs, screw around. Just do it all in Japanese. That’s the on
 
 I don’t quite know how to put this into words; I don’t quite know how to get his across to you; it’s all so clear in my head and so weaksauce on the monitor. But I can at least say this: when you take care of the physical, the mental eventually starts to take care of itself (and probably vice versa).
 
-[**You don’t have to control all the variables in order to achieve control of the entire situation.**](05-comfort-zone-growth-zone-panic-zone.md) Like a row of dominoes, you only have to topple one, to topple them all. All you have to do is put your body into Japanese — if you just keep your body there, Japanese will then put itself into your mind. I am repeating, restating and reiterating for a reason.
+[**You don’t have to control all the variables in order to achieve control of the entire situation.**](006-comfort-zone-growth-zone-panic-zone.md) Like a row of dominoes, you only have to topple one, to topple them all. All you have to do is put your body into Japanese — if you just keep your body there, Japanese will then put itself into your mind. I am repeating, restating and reiterating for a reason.
 
 Control where your body is and what is experiencing, and the rest shall fall into place. Leave your mind alone for now. It’ll catch up with you later.
 

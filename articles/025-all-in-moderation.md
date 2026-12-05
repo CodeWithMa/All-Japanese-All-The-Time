@@ -45,7 +45,7 @@ Don’t get me wrong. I am not advocating going to extremes for the sake of goin
 
 Most of the time, it’s fine to be moderate. But there are times, places and situations where one needs to **be moderate about being moderate**. There are times, places and situations where one needs to be thoroughly immoderate.
 
-Things are such that [we can only be immoderate about a few things](011-you-can-have-do-or-be-anything-but-you-cannot-have-do-or-be-everything.md). But it turns out that this immoderacy frequently makes for a better life for us and indeed the entire world. Remember friends, it was “moderate” in Europe 150 odd years ago to only bathe seasonally. It was “moderate” to perform surgery without washing hands. Yeah, that went well…
+Things are such that [we can only be immoderate about a few things](014-you-can-have-do-or-be-anything-but-you-cannot-have-do-or-be-everything.md). But it turns out that this immoderacy frequently makes for a better life for us and indeed the entire world. Remember friends, it was “moderate” in Europe 150 odd years ago to only bathe seasonally. It was “moderate” to perform surgery without washing hands. Yeah, that went well…
 
 Native speakers — Japanese kids — never run away from Japanese; they never give up; they never make excuses; they never avoid; they never skip. They live an immoderately Japanese life. There is no stop; there is no break; there is no gap; there are no exceptions; it is never “a busy day”. No matter whether there are inside, outside, upstairs, downstairs, sick, well, happy, sad, tired, hyper, at home, on the road, bathing, walking, running…everything is in Japanese, all the time.
 
