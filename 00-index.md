@@ -22,3 +22,4 @@ title: "Table of Contents / All Japanese All The Time Dot Com: How to learn Japa
 - [The African Way of Learning…Just Do It](articles/08-the-african-way-of-learning-just-do-it.md)
 - [10,000 Hours: Building Listening Comprehension](articles/09-10000-hours-building-listening-comprehension.md)
 - [Desires and Decisions](articles/010-desires-and-decisions.md)
+- [You can have do or be ANYthing, but you can’t have do or be EVERYthing](articles/011-you-can-have-do-or-be-anything-but-you-cannot-have-do-or-be-everything.md)
