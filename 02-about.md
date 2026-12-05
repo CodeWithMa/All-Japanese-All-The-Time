@@ -4,7 +4,7 @@ title: "About"
 
 Hey! Thanks for visiting! This site is about how you can learn Japanese without taking classes, by having fun and doing things you enjoy—watching movies, playing video games, reading comic books—you know: fun stuff! Stuff that you feel guilty about doing because you should be doing “serious things”.
 
-![[Pasted image 20230717195650.webp]]
+![Khatzumoto in an orange jacket by a window](assets/images/Pasted%20image%2020230717195650.webp)
 
 I am your host, Khatzumoto. My zits have been photoshopped out of that picture. I learned Japanese in 18 months by having fun. In June 2004, at the ripe old age of 21, all post-pubescent and supposedly past my mental/linguistic prime, I started learning Japanese. By September 2005, I had learned enough to read technical material, conduct business correspondence and job interviews in Japanese. By the next month, I landed a job as a software engineer at a large Japanese company in Tokyo (yay!).
 

@@ -23,7 +23,7 @@ Behold! The following paths of achievement (or lack thereof): the pothead, the p
 
 Problems: Single, discrete point — a fantasy, a dream — which is a good start, but no path, no granularity, no action, no nothing.
 
-![[Pasted image 20250810182319.avif]]
+![Pothead model: a goal without a path](assets/images/Pasted%20image%2020250810182319.avif)
 
 Big Dream, but nothing gets done. Not a single, bleeping thing. Potheads are also known as **pipe dreamers.**
 
@@ -31,7 +31,7 @@ Big Dream, but nothing gets done. Not a single, bleeping thing. Potheads are als
 
 Problems: Has goal (point) and path (line), but the path lacks granularity and elasticity. It is **conceptually beautiful and perfectly smooth, but unworkable** except under perfect (i.e. rarely fulfilled) conditions. The planner’s inability to stay on the line is frequently a cause of stress, pain and ultimately failure.
 
-![[Pasted image 20250810182407.avif]]
+![Planner model: a smooth, rigid path to the goal](assets/images/Pasted%20image%2020250810182407.avif)
 
 There is a harsh, rigid, continuous plan. Every deviation from this plan leads to harder sanctions and self-flagellation. In most cases, the sheer physical and emotional plan causes the planner to quit altogether. Planners are also known as **perfectionists.**
 
@@ -48,7 +48,7 @@ There is a harsh, rigid, continuous plan. Every deviation from this plan leads t
 - The player does not allow “imperfections” and deviations to perturb her. **She accepts deviations, and then corrects or even exploits them**.
 - The player may often actively seek new, advantageous deviations through playful experiments. She’s in it for the ride.
 
-![[Pasted image 20250810182626.avif]]
+![Player model: individual choices form a trend without a fixed line](assets/images/Pasted%20image%2020250810182626.avif)
 
 To repeat the text in the diagram (just in case):
 
@@ -73,7 +73,7 @@ When you touch something hot, you feel pain: this is your body trying to save yo
 
 ## Be A Player: Poke Dots Into Reality. There Is No Line
 
-![[Pasted image 20250810182925.avif]]
+![The player’s path is made of dots, not a line](assets/images/Pasted%20image%2020250810182925.avif)
 
 As you read this website, I do not want you to follow my advice. I do not want you to take my advice. I want you to _**use**_ my advice. You cannot be me, nor would you want to. You can be much better than that. Much better. You will be faced with situations that I never faced; you may have preferences that I do not. Follow my trend — I think I offer a good one — but **pick your own points: there is no line.**  
 [Case in point: my least favorite type of question is “how many kanji/sentences should I do per day”? As many as you pleasantly and consistently can. Stop asking to be commanded (ironically enough, if you were to stop asking to be commanded because of that last sentence, you would in fact be obeying a command…but anyhoo). Do what you want. Try a few “points” and see which ones work for you.]

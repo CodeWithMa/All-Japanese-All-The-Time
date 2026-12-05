@@ -4,7 +4,7 @@ Right, let’s give you an overview of the method I used to learn Japanese to fl
 
 Here’s a visual overview of the phases.
 
-![[Pasted image 20230718160543.webp]]
+![Timeline showing ongoing immersion and spaced repetition alongside kanji, kana, and sentence mining](assets/images/Pasted%20image%2020230718160543.webp)
 
 ## Phase 0: Belief
 
