@@ -1,0 +1,908 @@
+{
+  "contents": "https://web.archive.org/web/20220402213444/http://www.alljapaneseallthetime.com/blog/all-japanese-all-the-time-ajatt-how-to-learn-japanese-on-your-own-having-fun-and-to-fluency/",
+  "articles": [
+    {
+      "slug": "introduction-and-foreword",
+      "source": "https://web.archive.org/web/20210422093615/http://www.alljapaneseallthetime.com/blog/introduction-and-foreword/",
+      "file": "articles/001-introduction-and-foreword.html"
+    },
+    {
+      "slug": "about",
+      "source": "https://web.archive.org/web/20220404085718/http://www.alljapaneseallthetime.com/blog/about/",
+      "file": "articles/002-about.html"
+    },
+    {
+      "slug": "overview-page",
+      "source": "https://web.archive.org/web/20220103082545/http://www.alljapaneseallthetime.com/blog/about/overview-page/",
+      "file": "articles/003-overview-page.html"
+    },
+    {
+      "slug": "how-to-take-advice-including-mine",
+      "source": "https://web.archive.org/web/20220103064400/http://www.alljapaneseallthetime.com/blog/how-to-take-advice-including-mine/",
+      "file": "articles/004-how-to-take-advice-including-mine.html"
+    },
+    {
+      "slug": "how-to-accomplish-great-things-small-victories-winnable-games",
+      "source": "https://web.archive.org/web/20220120184418/http://www.alljapaneseallthetime.com/blog/how-to-accomplish-great-things-small-victories-winnable-games/",
+      "file": "articles/005-how-to-accomplish-great-things-small-victories-winnable-games.html"
+    },
+    {
+      "slug": "comfort-zone-growth-zone-panic-zone",
+      "source": "https://web.archive.org/web/20220128021231/http://www.alljapaneseallthetime.com/blog/comfort-zone-growth-zone-panic-zone/",
+      "file": "articles/006-comfort-zone-growth-zone-panic-zone.html"
+    },
+    {
+      "slug": "potheads-planners-and-players",
+      "source": "https://web.archive.org/web/20220308100225/http://www.alljapaneseallthetime.com/blog/potheads-planners-and-players/",
+      "file": "articles/007-potheads-planners-and-players.html"
+    },
+    {
+      "slug": "tortoises-and-hares",
+      "source": "https://web.archive.org/web/20211127174407/http://www.alljapaneseallthetime.com/blog/tortoises-and-hares/",
+      "file": "articles/008-tortoises-and-hares.html"
+    },
+    {
+      "slug": "aim-to-fail",
+      "source": "https://web.archive.org/web/20220127050705/http://www.alljapaneseallthetime.com/blog/aim-to-fail/",
+      "file": "articles/009-aim-to-fail.html"
+    },
+    {
+      "slug": "cute-girls-mathematics-language",
+      "source": "https://web.archive.org/web/20220127055342/http://www.alljapaneseallthetime.com/blog/cute-girls-mathematics-language/",
+      "file": "articles/010-cute-girls-mathematics-language.html"
+    },
+    {
+      "slug": "the-african-way-of-learning-just-do-it",
+      "source": "https://web.archive.org/web/20220509091257/http://www.alljapaneseallthetime.com/blog/the-african-way-of-learning-just-do-it/",
+      "file": "articles/011-the-african-way-of-learning-just-do-it.html"
+    },
+    {
+      "slug": "10000-hours-building-listening-comprehension",
+      "source": "https://web.archive.org/web/20220128054949/http://www.alljapaneseallthetime.com/blog/10000-hours-building-listening-comprehension/",
+      "file": "articles/012-10000-hours-building-listening-comprehension.html"
+    },
+    {
+      "slug": "desires-and-decisions",
+      "source": "https://web.archive.org/web/20220205093218/http://www.alljapaneseallthetime.com/blog/desires-and-decisions/",
+      "file": "articles/013-desires-and-decisions.html"
+    },
+    {
+      "slug": "you-can-have-do-or-be-anything-but-you-cannot-have-do-or-be-everything",
+      "source": "https://web.archive.org/web/20220520141313/http://www.alljapaneseallthetime.com/blog/you-can-have-do-or-be-anything-but-you-cannot-have-do-or-be-everything/",
+      "file": "articles/014-you-can-have-do-or-be-anything-but-you-cannot-have-do-or-be-everything.html"
+    },
+    {
+      "slug": "showing-up",
+      "source": "https://web.archive.org/web/20220214082646/http://www.alljapaneseallthetime.com/blog/showing-up/",
+      "file": "articles/015-showing-up.html"
+    },
+    {
+      "slug": "propaganda",
+      "source": "https://web.archive.org/web/20210302201535/http://www.alljapaneseallthetime.com/blog/propaganda/",
+      "file": "articles/016-propaganda.html"
+    },
+    {
+      "slug": "classes-suck",
+      "source": "https://web.archive.org/web/20220127053714/http://www.alljapaneseallthetime.com/blog/classes-suck/",
+      "file": "articles/017-classes-suck.html"
+    },
+    {
+      "slug": "no-fun-no-good",
+      "source": "https://web.archive.org/web/20220128050457/http://www.alljapaneseallthetime.com/blog/no-fun-no-good/",
+      "file": "articles/018-no-fun-no-good.html"
+    },
+    {
+      "slug": "language-is-a-martial-art",
+      "source": "https://web.archive.org/web/20220519154552/http://www.alljapaneseallthetime.com/blog/language-is-a-martial-art/",
+      "file": "articles/019-language-is-a-martial-art.html"
+    },
+    {
+      "slug": "language-is-acting",
+      "source": "https://web.archive.org/web/20220128063336/http://www.alljapaneseallthetime.com/blog/language-is-acting/",
+      "file": "articles/020-language-is-acting.html"
+    },
+    {
+      "slug": "language-is-like-a-video-game",
+      "source": "https://web.archive.org/web/20211017100202/http://www.alljapaneseallthetime.com/blog/language-is-like-a-video-game/",
+      "file": "articles/021-language-is-like-a-video-game.html"
+    },
+    {
+      "slug": "stop-mystifying-japanese",
+      "source": "https://web.archive.org/web/20220128050541/http://www.alljapaneseallthetime.com/blog/stop-mystifying-japanese/",
+      "file": "articles/022-stop-mystifying-japanese.html"
+    },
+    {
+      "slug": "there-was-a-time-when",
+      "source": "https://web.archive.org/web/20220124052018/http://www.alljapaneseallthetime.com/blog/there-was-a-time-when/",
+      "file": "articles/023-there-was-a-time-when.html"
+    },
+    {
+      "slug": "other-peoples-perceptiveness-opp-what-it-takes-to-be-great",
+      "source": "https://web.archive.org/web/20220705003104/http://www.alljapaneseallthetime.com/blog/other-peoples-perceptiveness-opp-what-it-takes-to-be-great/",
+      "file": "articles/024-other-peoples-perceptiveness-opp-what-it-takes-to-be-great.html"
+    },
+    {
+      "slug": "all-in-moderation",
+      "source": "https://web.archive.org/web/20220705003506/http://www.alljapaneseallthetime.com/blog/all-in-moderation/",
+      "file": "articles/025-all-in-moderation.html"
+    },
+    {
+      "slug": "beyond-binging-and-purging-why-you-maybe-shouldnt-try-overcorrecting-for-when-you-screw-up",
+      "source": "https://web.archive.org/web/20211129084729/http://www.alljapaneseallthetime.com/blog/beyond-binging-and-purging-why-you-maybe-shouldnt-try-overcorrecting-for-when-you-screw-up/",
+      "file": "articles/026-beyond-binging-and-purging-why-you-maybe-shouldnt-try-overcorrecting-for-when-you-screw-up.html"
+    },
+    {
+      "slug": "are-you-a-three-day-monk",
+      "source": "https://web.archive.org/web/20211127175810/http://www.alljapaneseallthetime.com/blog/are-you-a-three-day-monk/",
+      "file": "articles/027-are-you-a-three-day-monk.html"
+    },
+    {
+      "slug": "boiling-water",
+      "source": "https://web.archive.org/web/20211205141957/http://www.alljapaneseallthetime.com/blog/boiling-water/",
+      "file": "articles/028-boiling-water.html"
+    },
+    {
+      "slug": "motivation-for-cynical-people",
+      "source": "https://web.archive.org/web/20211027110719/http://www.alljapaneseallthetime.com/blog/motivation-for-cynical-people/",
+      "file": "articles/029-motivation-for-cynical-people.html"
+    },
+    {
+      "slug": "the-language-learners-prayer",
+      "source": "https://web.archive.org/web/20220705003139/http://www.alljapaneseallthetime.com/blog/the-language-learners-prayer/",
+      "file": "articles/030-the-language-learners-prayer.html"
+    },
+    {
+      "slug": "the-eternal-sorrow-of-the-intermediate-learner-“are-we-there-yet”-syndrome",
+      "source": "https://web.archive.org/web/20220814182359/http://www.alljapaneseallthetime.com/blog/the-eternal-sorrow-of-the-intermediate-learner-are-we-there-yet-syndrome/",
+      "file": "articles/031-the-eternal-sorrow-of-the-intermediate-learner-“are-we-there-yet”-syndrome.html"
+    },
+    {
+      "slug": "practice-dont-beat-yourself-up",
+      "source": "https://web.archive.org/web/20210916204730/http://www.alljapaneseallthetime.com/blog/practice-dont-beat-yourself-up/",
+      "file": "articles/032-practice-dont-beat-yourself-up.html"
+    },
+    {
+      "slug": "i-meant-to-do-that",
+      "source": "https://web.archive.org/web/20211201180522/http://www.alljapaneseallthetime.com/blog/i-meant-to-do-that/",
+      "file": "articles/033-i-meant-to-do-that.html"
+    },
+    {
+      "slug": "make-the-process-fit-the-person",
+      "source": "https://web.archive.org/web/20220128005325/http://www.alljapaneseallthetime.com/blog/make-the-process-fit-the-person/",
+      "file": "articles/034-make-the-process-fit-the-person.html"
+    },
+    {
+      "slug": "inertia-can-be-your-friend",
+      "source": "https://web.archive.org/web/20211027102834/http://www.alljapaneseallthetime.com/blog/inertia-can-be-your-friend/",
+      "file": "articles/035-inertia-can-be-your-friend.html"
+    },
+    {
+      "slug": "how-to-learn-japanese-in-1-second",
+      "source": "https://web.archive.org/web/20220704233138/http://www.alljapaneseallthetime.com/blog/how-to-learn-japanese-in-1-second/",
+      "file": "articles/036-how-to-learn-japanese-in-1-second.html"
+    },
+    {
+      "slug": "the-fork-the-choice-and-you",
+      "source": "https://web.archive.org/web/20220520124914/http://www.alljapaneseallthetime.com/blog/the-fork-the-choice-and-you/",
+      "file": "articles/037-the-fork-the-choice-and-you.html"
+    },
+    {
+      "slug": "just-do-one-lowering-your-standards-and-using-patterns-from-addictions-to-achieve-success",
+      "source": "https://web.archive.org/web/20220127060951/http://www.alljapaneseallthetime.com/blog/just-do-one-lowering-your-standards-and-using-patterns-from-addictions-to-achieve-success/",
+      "file": "articles/038-just-do-one-lowering-your-standards-and-using-patterns-from-addictions-to-achieve-success.html"
+    },
+    {
+      "slug": "strategies-for-overcoming-burnout",
+      "source": "https://web.archive.org/web/20220818102917/http://www.alljapaneseallthetime.com/blog/strategies-for-overcoming-burnout/",
+      "file": "articles/039-strategies-for-overcoming-burnout.html"
+    },
+    {
+      "slug": "calm-down-and-hurry-up",
+      "source": "https://web.archive.org/web/20221007225232/http://www.alljapaneseallthetime.com/blog/calm-down-and-hurry-up/",
+      "file": "articles/040-calm-down-and-hurry-up.html"
+    },
+    {
+      "slug": "ask-not",
+      "source": "https://web.archive.org/web/20220705002028/http://www.alljapaneseallthetime.com/blog/ask-not/",
+      "file": "articles/041-ask-not.html"
+    },
+    {
+      "slug": "when-will-i-get-funny",
+      "source": "https://web.archive.org/web/20220120160421/http://www.alljapaneseallthetime.com/blog/when-will-i-get-funny/",
+      "file": "articles/042-when-will-i-get-funny.html"
+    },
+    {
+      "slug": "unrealistic-expectations-that-you-need-to-stop-having",
+      "source": "https://web.archive.org/web/20220704233725/http://www.alljapaneseallthetime.com/blog/unrealistic-expectations-that-you-need-to-stop-having/",
+      "file": "articles/043-unrealistic-expectations-that-you-need-to-stop-having.html"
+    },
+    {
+      "slug": "time-management-too-much-japanese",
+      "source": "https://web.archive.org/web/20220103105447/http://www.alljapaneseallthetime.com/blog/time-management-too-much-japanese/",
+      "file": "articles/044-time-management-too-much-japanese.html"
+    },
+    {
+      "slug": "time-management-2-the-stuff-i-forgot-to-say-last-time",
+      "source": "https://web.archive.org/web/20210626154126/http://www.alljapaneseallthetime.com/blog/time-management-2-the-stuff-i-forgot-to-say-last-time/",
+      "file": "articles/045-time-management-2-the-stuff-i-forgot-to-say-last-time.html"
+    },
+    {
+      "slug": "automated-discipline-how-to-keep-new-years-resolutions-and-stay-on-track-all-the-time",
+      "source": "https://web.archive.org/web/20211027060744/http://www.alljapaneseallthetime.com/blog/automated-discipline-how-to-keep-new-years-resolutions-and-stay-on-track-all-the-time/",
+      "file": "articles/046-automated-discipline-how-to-keep-new-years-resolutions-and-stay-on-track-all-the-time.html"
+    },
+    {
+      "slug": "intermediate-goals-mini-dreams",
+      "source": "https://web.archive.org/web/20211103010435/http://www.alljapaneseallthetime.com/blog/intermediate-goals-mini-dreams/",
+      "file": "articles/047-intermediate-goals-mini-dreams.html"
+    },
+    {
+      "slug": "little-and-often",
+      "source": "https://web.archive.org/web/20220131000523/http://www.alljapaneseallthetime.com/blog/little-and-often/",
+      "file": "articles/048-little-and-often.html"
+    },
+    {
+      "slug": "processes-not-results-or-everything-i-ever-needed-to-know-about-life-i-learned-washing-dishes",
+      "source": "https://web.archive.org/web/20220704233250/http://www.alljapaneseallthetime.com/blog/processes-not-results-or-everything-i-ever-needed-to-know-about-life-i-learned-washing-dishes/",
+      "file": "articles/049-processes-not-results-or-everything-i-ever-needed-to-know-about-life-i-learned-washing-dishes.html"
+    },
+    {
+      "slug": "turn-yourself-into-a-monster-what-to-do-when-people-around-you-are-not-encouraging-or-supportive",
+      "source": "https://web.archive.org/web/20220130201325/http://www.alljapaneseallthetime.com/blog/turn-yourself-into-a-monster-what-to-do-when-people-around-you-are-not-encouraging-or-supportive/",
+      "file": "articles/050-turn-yourself-into-a-monster-what-to-do-when-people-around-you-are-not-encouraging-or-supportive.html"
+    },
+    {
+      "slug": "social-resistance",
+      "source": "https://web.archive.org/web/20220705002214/http://www.alljapaneseallthetime.com/blog/social-resistance/",
+      "file": "articles/051-social-resistance.html"
+    },
+    {
+      "slug": "why-you-should-keep-listening-even-if-you-dont-understand",
+      "source": "https://web.archive.org/web/20220520143506/http://www.alljapaneseallthetime.com/blog/why-you-should-keep-listening-even-if-you-dont-understand/",
+      "file": "articles/052-why-you-should-keep-listening-even-if-you-dont-understand.html"
+    },
+    {
+      "slug": "if-immersion-works-so-well-then-why-can-people-live-in-a-country-for-double-digit-years-and-never-learn-the-language",
+      "source": "https://web.archive.org/web/20220103061619/http://www.alljapaneseallthetime.com/blog/if-immersion-works-so-well-then-why-can-people-live-in-a-country-for-double-digit-years-and-never-learn-the-language/",
+      "file": "articles/053-if-immersion-works-so-well-then-why-can-people-live-in-a-country-for-double-digit-years-and-never-learn-the-language.html"
+    },
+    {
+      "slug": "no-speak-english",
+      "source": "https://web.archive.org/web/20220519150324/http://www.alljapaneseallthetime.com/blog/no-speak-english/",
+      "file": "articles/054-no-speak-english.html"
+    },
+    {
+      "slug": "the-immersion-environment-rome-wasnt-built-in-a-daybut-this-isnt-rome-so-a-week-should-totally-do",
+      "source": "https://web.archive.org/web/20220127063128/http://www.alljapaneseallthetime.com/blog/the-immersion-environment-rome-wasnt-built-in-a-daybut-this-isnt-rome-so-a-week-should-totally-do/",
+      "file": "articles/055-the-immersion-environment-rome-wasnt-built-in-a-daybut-this-isnt-rome-so-a-week-should-totally-do.html"
+    },
+    {
+      "slug": "japan-is-wherever-you-are-10-ways-to-turn-your-environment-japanese",
+      "source": "https://web.archive.org/web/20220410201917/http://www.alljapaneseallthetime.com/blog/japan-is-wherever-you-are-10-ways-to-turn-your-environment-japanese/",
+      "file": "articles/056-japan-is-wherever-you-are-10-ways-to-turn-your-environment-japanese.html"
+    },
+    {
+      "slug": "make-japanese-the-center-of-your-life-the-only-time-you-have-is-the-time-you-make",
+      "source": "https://web.archive.org/web/20220128061037/http://www.alljapaneseallthetime.com/blog/make-japanese-the-center-of-your-life-the-only-time-you-have-is-the-time-you-make/",
+      "file": "articles/057-make-japanese-the-center-of-your-life-the-only-time-you-have-is-the-time-you-make.html"
+    },
+    {
+      "slug": "but-i-dont-have-time-for-immersion-what-to-do-when-youre-a-high-school-student-whose-life-is-ruled-by-others",
+      "source": "https://web.archive.org/web/20211028182135/http://www.alljapaneseallthetime.com/blog/but-i-dont-have-time-for-immersion-what-to-do-when-youre-a-high-school-student-whose-life-is-ruled-by-others/",
+      "file": "articles/058-but-i-dont-have-time-for-immersion-what-to-do-when-youre-a-high-school-student-whose-life-is-ruled-by-others.html"
+    },
+    {
+      "slug": "eat-your-dessert-first-why-doing-the-fun-stuff-is-the-most-effective-way-of-learning-japanese",
+      "source": "https://web.archive.org/web/20220705012222/http://www.alljapaneseallthetime.com/blog/eat-your-dessert-first-why-doing-the-fun-stuff-is-the-most-effective-way-of-learning-japanese/",
+      "file": "articles/059-eat-your-dessert-first-why-doing-the-fun-stuff-is-the-most-effective-way-of-learning-japanese.html"
+    },
+    {
+      "slug": "shaping-what-the-immersion-environment-does-for-you",
+      "source": "https://web.archive.org/web/20220128044610/http://www.alljapaneseallthetime.com/blog/shaping-what-the-immersion-environment-does-for-you/",
+      "file": "articles/060-shaping-what-the-immersion-environment-does-for-you.html"
+    },
+    {
+      "slug": "compromise-maintaining-your-immersion-environment-without-completely-alienating-your-fellows…or-yourself",
+      "source": "https://alljapanesealltheti.me/blog/compromise-maintaining-your-immersion-environment-without-completely-alienating-your-fellows%E2%80%A6or-yourself/index.html",
+      "file": "articles/061-compromise-maintaining-your-immersion-environment-without-completely-alienating-your-fellows…or-yourself.html"
+    },
+    {
+      "slug": "massive-turnover",
+      "source": "https://alljapanesealltheti.me/blog/massive-turnover/index.html",
+      "file": "articles/062-massive-turnover.html"
+    },
+    {
+      "slug": "taking-a-break-the-third-way",
+      "source": "https://alljapanesealltheti.me/blog/taking-a-break-the-third-way/index.html",
+      "file": "articles/063-taking-a-break-the-third-way.html"
+    },
+    {
+      "slug": "you-dont-have-a-foreign-language-problem-you-have-an-adult-literacy-problem",
+      "source": "https://alljapanesealltheti.me/blog/you-dont-have-a-foreign-language-problem-you-have-an-adult-literacy-problem/index.html",
+      "file": "articles/064-you-dont-have-a-foreign-language-problem-you-have-an-adult-literacy-problem.html"
+    },
+    {
+      "slug": "what-is-an-srs",
+      "source": "https://web.archive.org/web/20220214175048/http://www.alljapaneseallthetime.com/blog/what-is-an-srs/",
+      "file": "articles/065-what-is-an-srs.html"
+    },
+    {
+      "slug": "what-is-an-srs-2",
+      "source": "https://alljapanesealltheti.me/blog/what-is-an-srs-2/index.html",
+      "file": "articles/066-what-is-an-srs-2.html"
+    },
+    {
+      "slug": "how-to-score-yourself-on-repetitions",
+      "source": "https://alljapanesealltheti.me/blog/how-to-score-yourself-on-repetitions/index.html",
+      "file": "articles/067-how-to-score-yourself-on-repetitions.html"
+    },
+    {
+      "slug": "how-to-score-srs-repetitions-2",
+      "source": "https://alljapanesealltheti.me/blog/how-to-score-srs-repetitions-2/index.html",
+      "file": "articles/068-how-to-score-srs-repetitions-2.html"
+    },
+    {
+      "slug": "how-to-learn-kanji-using-an-srs",
+      "source": "https://alljapanesealltheti.me/blog/how-to-learn-kanji-using-an-srs/index.html",
+      "file": "articles/069-how-to-learn-kanji-using-an-srs.html"
+    },
+    {
+      "slug": "lazy-kanji-cards-a-new-srs-card-format",
+      "source": "https://alljapanesealltheti.me/blog/lazy-kanji-cards-a-new-srs-card-format/index.html",
+      "file": "articles/070-lazy-kanji-cards-a-new-srs-card-format.html"
+    },
+    {
+      "slug": "lazy-kanji-cards-an-ajatteer-shares-a-personal-status-report",
+      "source": "https://alljapanesealltheti.me/blog/lazy-kanji-cards-an-ajatteer-shares-a-personal-status-report/index.html",
+      "file": "articles/071-lazy-kanji-cards-an-ajatteer-shares-a-personal-status-report.html"
+    },
+    {
+      "slug": "one-kanji-poster-to-rule-them-all-one-kanji-poster-to-bind-them-one-kanji-poster-to-view-them-all-and-into-the-mind-grind-them",
+      "source": "https://alljapanesealltheti.me/blog/one-kanji-poster-to-rule-them-all-one-kanji-poster-to-bind-them-one-kanji-poster-to-view-them-all-and-into-the-mind-grind-them/index.html",
+      "file": "articles/072-one-kanji-poster-to-rule-them-all-one-kanji-poster-to-bind-them-one-kanji-poster-to-view-them-all-and-into-the-mind-grind-them.html"
+    },
+    {
+      "slug": "kanji-files",
+      "source": "https://web.archive.org/web/20220128055730/http://www.alljapaneseallthetime.com/blog/kanji-files/",
+      "file": "articles/073-kanji-files.html"
+    },
+    {
+      "slug": "whats-its-like-in-the-beginning-and-you-dont-know-jack-or-how-to-watch-japanese-tv",
+      "source": "https://alljapanesealltheti.me/blog/whats-its-like-in-the-beginning-and-you-dont-know-jack-or-how-to-watch-japanese-tv/index.html",
+      "file": "articles/074-whats-its-like-in-the-beginning-and-you-dont-know-jack-or-how-to-watch-japanese-tv.html"
+    },
+    {
+      "slug": "how-to-watch-the-news-in-japanese",
+      "source": "https://alljapanesealltheti.me/blog/how-to-watch-the-news-in-japanese/index.html",
+      "file": "articles/075-how-to-watch-the-news-in-japanese.html"
+    },
+    {
+      "slug": "on-grammar",
+      "source": "https://alljapanesealltheti.me/blog/on-grammar/index.html",
+      "file": "articles/076-on-grammar.html"
+    },
+    {
+      "slug": "there-is-no-grammar",
+      "source": "https://alljapanesealltheti.me/blog/there-is-no-grammar/index.html",
+      "file": "articles/077-there-is-no-grammar.html"
+    },
+    {
+      "slug": "grammar-does-not-exist-2",
+      "source": "https://alljapanesealltheti.me/blog/grammar-does-not-exist-2/index.html",
+      "file": "articles/078-grammar-does-not-exist-2.html"
+    },
+    {
+      "slug": "what-about-languages-with-tons-of-inflection-or-the-world-is-flat",
+      "source": "https://web.archive.org/web/20210916211644/http://www.alljapaneseallthetime.com/blog/what-about-languages-with-tons-of-inflection-or-the-world-is-flat/",
+      "file": "articles/079-what-about-languages-with-tons-of-inflection-or-the-world-is-flat.html"
+    },
+    {
+      "slug": "on-input",
+      "source": "https://web.archive.org/web/20220818105405/http://www.alljapaneseallthetime.com/blog/on-input/",
+      "file": "articles/080-on-input.html"
+    },
+    {
+      "slug": "10000-sentences-input-before-output",
+      "source": "https://alljapanesealltheti.me/blog/10000-sentences-input-before-output/index.html",
+      "file": "articles/081-10000-sentences-input-before-output.html"
+    },
+    {
+      "slug": "10000-sentences-why",
+      "source": "https://alljapanesealltheti.me/blog/10000-sentences-why/index.html",
+      "file": "articles/082-10000-sentences-why.html"
+    },
+    {
+      "slug": "10000-sentences-how",
+      "source": "https://alljapanesealltheti.me/blog/10000-sentences-how/index.html",
+      "file": "articles/083-10000-sentences-how.html"
+    },
+    {
+      "slug": "just-because-its-not-painful-that-doesnt-mean-youre-not-learning",
+      "source": "https://alljapanesealltheti.me/blog/just-because-its-not-painful-that-doesnt-mean-youre-not-learning/index.html",
+      "file": "articles/084-just-because-its-not-painful-that-doesnt-mean-youre-not-learning.html"
+    },
+    {
+      "slug": "about-srssentence-writing-practice",
+      "source": "https://alljapanesealltheti.me/blog/about-srssentence-writing-practice/index.html",
+      "file": "articles/085-about-srssentence-writing-practice.html"
+    },
+    {
+      "slug": "10000-sentences-where",
+      "source": "https://alljapanesealltheti.me/blog/10000-sentences-where/index.html",
+      "file": "articles/086-10000-sentences-where.html"
+    },
+    {
+      "slug": "10000-sentences-more-on-what-sentences-to-learn",
+      "source": "https://alljapanesealltheti.me/blog/10000-sentences-more-on-what-sentences-to-learn/index.html",
+      "file": "articles/087-10000-sentences-more-on-what-sentences-to-learn.html"
+    },
+    {
+      "slug": "srs-precedence-rules",
+      "source": "https://alljapanesealltheti.me/blog/srs-precedence-rules/index.html",
+      "file": "articles/088-srs-precedence-rules.html"
+    },
+    {
+      "slug": "how-to-banish-boredom-from-sentence-mining-sentence-picking",
+      "source": "https://alljapanesealltheti.me/blog/how-to-banish-boredom-from-sentence-mining-sentence-picking/index.html",
+      "file": "articles/089-how-to-banish-boredom-from-sentence-mining-sentence-picking.html"
+    },
+    {
+      "slug": "popping-bubblewrap-tips-for-better-srs-sentence-items",
+      "source": "https://alljapanesealltheti.me/blog/popping-bubblewrap-tips-for-better-srs-sentence-items/index.html",
+      "file": "articles/090-popping-bubblewrap-tips-for-better-srs-sentence-items.html"
+    },
+    {
+      "slug": "secrets-to-smoother-srsing-part-1-the-srs-is-a-servant-not-a-master",
+      "source": "https://alljapanesealltheti.me/blog/secrets-to-smoother-srsing-part-1-the-srs-is-a-servant-not-a-master/index.html",
+      "file": "articles/091-secrets-to-smoother-srsing-part-1-the-srs-is-a-servant-not-a-master.html"
+    },
+    {
+      "slug": "secrets-to-smoother-srsing-part-2-fun",
+      "source": "https://web.archive.org/web/20210302195851/http://www.alljapaneseallthetime.com/blog/secrets-to-smoother-srsing-part-2-fun/",
+      "file": "articles/092-secrets-to-smoother-srsing-part-2-fun.html"
+    },
+    {
+      "slug": "secrets-to-smoother-srsing-part-3-don’t-go-looking-for-items-let-them-come-find-you",
+      "source": "https://alljapanesealltheti.me/blog/secrets-to-smoother-srsing-part-3-don%E2%80%99t-go-looking-for-items-let-them-come-find-you/index.html",
+      "file": "articles/093-secrets-to-smoother-srsing-part-3-don’t-go-looking-for-items-let-them-come-find-you.html"
+    },
+    {
+      "slug": "secrets-to-smoother-srsing-part-4-collect-em-to-throw-away",
+      "source": "https://alljapanesealltheti.me/blog/secrets-to-smoother-srsing-part-4-collect-em-to-throw-away/index.html",
+      "file": "articles/094-secrets-to-smoother-srsing-part-4-collect-em-to-throw-away.html"
+    },
+    {
+      "slug": "secrets-to-smoother-srsing-part-5-timeboxing",
+      "source": "https://alljapanesealltheti.me/blog/secrets-to-smoother-srsing-part-5-timeboxing/index.html",
+      "file": "articles/095-secrets-to-smoother-srsing-part-5-timeboxing.html"
+    },
+    {
+      "slug": "secrets-to-smoother-srsing-part-6-maintain-only-the-baselinesrs-holidays",
+      "source": "https://alljapanesealltheti.me/blog/secrets-to-smoother-srsing-part-6-maintain-only-the-baselinesrs-holidays/index.html",
+      "file": "articles/096-secrets-to-smoother-srsing-part-6-maintain-only-the-baselinesrs-holidays.html"
+    },
+    {
+      "slug": "secrets-to-smoother-srsing-part-7-the-place-of-pre-mined-srsing-and-other-ramblings",
+      "source": "https://alljapanesealltheti.me/blog/secrets-to-smoother-srsing-part-7-the-place-of-pre-mined-srsing-and-other-ramblings/index.html",
+      "file": "articles/097-secrets-to-smoother-srsing-part-7-the-place-of-pre-mined-srsing-and-other-ramblings.html"
+    },
+    {
+      "slug": "i-just-dont-feel-like-doing-sentence-reps-any-more-dude",
+      "source": "https://web.archive.org/web/20220519150935/http://www.alljapaneseallthetime.com/blog/i-just-dont-feel-like-doing-sentence-reps-any-more-dude/",
+      "file": "articles/098-i-just-dont-feel-like-doing-sentence-reps-any-more-dude.html"
+    },
+    {
+      "slug": "how-to-use-a-japanese-textbook",
+      "source": "https://alljapanesealltheti.me/blog/how-to-use-a-japanese-textbook/index.html",
+      "file": "articles/099-how-to-use-a-japanese-textbook.html"
+    },
+    {
+      "slug": "why-monolingual-dictionaries-are-worth-your-time",
+      "source": "https://alljapanesealltheti.me/blog/why-monolingual-dictionaries-are-worth-your-time/index.html",
+      "file": "articles/100-why-monolingual-dictionaries-are-worth-your-time.html"
+    },
+    {
+      "slug": "how-to-make-the-transition-to-monolingual-dictionaries",
+      "source": "https://alljapanesealltheti.me/blog/how-to-make-the-transition-to-monolingual-dictionaries/index.html",
+      "file": "articles/101-how-to-make-the-transition-to-monolingual-dictionaries.html"
+    },
+    {
+      "slug": "how-to-really-make-the-transition-to-monolingual-dictionaries",
+      "source": "https://alljapanesealltheti.me/blog/how-to-really-make-the-transition-to-monolingual-dictionaries/index.html",
+      "file": "articles/102-how-to-really-make-the-transition-to-monolingual-dictionaries.html"
+    },
+    {
+      "slug": "how-to-pronounce-japanese",
+      "source": "https://web.archive.org/web/20220127050743/http://www.alljapaneseallthetime.com/blog/how-to-pronounce-japanese/",
+      "file": "articles/103-how-to-pronounce-japanese.html"
+    },
+    {
+      "slug": "how-to-speak-like-a-native",
+      "source": "https://alljapanesealltheti.me/blog/how-to-speak-like-a-native/index.html",
+      "file": "articles/104-how-to-speak-like-a-native.html"
+    },
+    {
+      "slug": "critical-frequency-a-brand-new-way-of-looking-at-language-exposure",
+      "source": "https://alljapanesealltheti.me/blog/critical-frequency-a-brand-new-way-of-looking-at-language-exposure/index.html",
+      "file": "articles/105-critical-frequency-a-brand-new-way-of-looking-at-language-exposure.html"
+    },
+    {
+      "slug": "whatever-happened-to-boiling-water",
+      "source": "https://alljapanesealltheti.me/blog/whatever-happened-to-boiling-water/index.html",
+      "file": "articles/106-whatever-happened-to-boiling-water.html"
+    },
+    {
+      "slug": "how-to-learn-multiple-languages-without-getting-confused-the-laddering-method",
+      "source": "https://alljapanesealltheti.me/blog/how-to-learn-multiple-languages-without-getting-confused-the-laddering-method/index.html",
+      "file": "articles/107-how-to-learn-multiple-languages-without-getting-confused-the-laddering-method.html"
+    },
+    {
+      "slug": "how-do-i-learn-500-languages-at-once",
+      "source": "https://web.archive.org/web/20220330054023/http://www.alljapaneseallthetime.com/blog/how-do-i-learn-500-languages-at-once/",
+      "file": "articles/108-how-do-i-learn-500-languages-at-once.html"
+    },
+    {
+      "slug": "language-as-an-investment",
+      "source": "https://web.archive.org/web/20220814185805/http://www.alljapaneseallthetime.com/blog/language-as-an-investment/",
+      "file": "articles/109-language-as-an-investment.html"
+    },
+    {
+      "slug": "managing-greed-how-to-deal-with-your-language-lust",
+      "source": "https://web.archive.org/web/20221002225810/http://www.alljapaneseallthetime.com/blog/managing-greed-how-to-deal-with-your-language-lust/",
+      "file": "articles/110-managing-greed-how-to-deal-with-your-language-lust.html"
+    },
+    {
+      "slug": "learning-songs-using-the-srs-my-current-method",
+      "source": "https://alljapanesealltheti.me/blog/learning-songs-using-the-srs-my-current-method/index.html",
+      "file": "articles/111-learning-songs-using-the-srs-my-current-method.html"
+    },
+    {
+      "slug": "faqs-frequently-asked-questions",
+      "source": "https://alljapanesealltheti.me/blog/faqs-frequently-asked-questions/index.html",
+      "file": "articles/112-faqs-frequently-asked-questions.html"
+    },
+    {
+      "slug": "help-a-reader-out",
+      "source": "https://web.archive.org/web/20211204010619/http://www.alljapaneseallthetime.com/blog/help-a-reader-out/",
+      "file": "articles/113-help-a-reader-out.html"
+    },
+    {
+      "slug": "isnt-real-japanese-too-hard-for-beginners",
+      "source": "https://web.archive.org/web/20220518032427/http://www.alljapaneseallthetime.com/blog/isnt-real-japanese-too-hard-for-beginners/",
+      "file": "articles/114-isnt-real-japanese-too-hard-for-beginners.html"
+    },
+    {
+      "slug": "how-many-languages-abandoning-a-language-after-bad-experiences",
+      "source": "https://alljapanesealltheti.me/blog/how-many-languages-abandoning-a-language-after-bad-experiences/index.html",
+      "file": "articles/115-how-many-languages-abandoning-a-language-after-bad-experiences.html"
+    },
+    {
+      "slug": "on-the-very-serious-subject-of-how-to-have-fun-all-the-time",
+      "source": "https://alljapanesealltheti.me/blog/on-the-very-serious-subject-of-how-to-have-fun-all-the-time/index.html",
+      "file": "articles/116-on-the-very-serious-subject-of-how-to-have-fun-all-the-time.html"
+    },
+    {
+      "slug": "understanding-the-news-james-success-story",
+      "source": "https://alljapanesealltheti.me/blog/understanding-the-news-james-success-story/index.html",
+      "file": "articles/117-understanding-the-news-james-success-story.html"
+    },
+    {
+      "slug": "success-story-ive-finally-figured-out-this-ajatt-thing",
+      "source": "https://web.archive.org/web/20220128062649/http://www.alljapaneseallthetime.com/blog/success-story-ive-finally-figured-out-this-ajatt-thing/",
+      "file": "articles/118-success-story-ive-finally-figured-out-this-ajatt-thing.html"
+    },
+    {
+      "slug": "make-friends-from-japan-the-smart-way-mylanguageexchangecom",
+      "source": "https://alljapanesealltheti.me/blog/make-friends-from-japan-the-smart-way-mylanguageexchangecom/index.html",
+      "file": "articles/119-make-friends-from-japan-the-smart-way-mylanguageexchangecom.html"
+    },
+    {
+      "slug": "japanese-music-recommendations-from-ajatteers",
+      "source": "https://alljapanesealltheti.me/blog/japanese-music-recommendations-from-ajatteers/index.html",
+      "file": "articles/120-japanese-music-recommendations-from-ajatteers.html"
+    },
+    {
+      "slug": "japanese-shows-with-exact-subs-the-list-of-honour",
+      "source": "https://web.archive.org/web/20220214041746/http://www.alljapaneseallthetime.com/blog/japanese-shows-with-exact-subs-the-list-of-honour/",
+      "file": "articles/121-japanese-shows-with-exact-subs-the-list-of-honour.html"
+    },
+    {
+      "slug": "the-top-10-best-japanese-tv-shows-of-recent-times",
+      "source": "https://alljapanesealltheti.me/blog/the-top-10-best-japanese-tv-shows-of-recent-times/index.html",
+      "file": "articles/122-the-top-10-best-japanese-tv-shows-of-recent-times.html"
+    },
+    {
+      "slug": "top-10-best-japanese-comedians",
+      "source": "https://alljapanesealltheti.me/blog/top-10-best-japanese-comedians/index.html",
+      "file": "articles/123-top-10-best-japanese-comedians.html"
+    },
+    {
+      "slug": "saying-yes-to-yesasia-free-worldwide-shipping-paypal-wide-selection-smiles",
+      "source": "https://web.archive.org/web/20220517114209/http://www.alljapaneseallthetime.com/blog/saying-yes-to-yesasia-free-worldwide-shipping-paypal-wide-selection-smiles/",
+      "file": "articles/124-saying-yes-to-yesasia-free-worldwide-shipping-paypal-wide-selection-smiles.html"
+    },
+    {
+      "slug": "shopping-japanese-online-stores-from-abroad",
+      "source": "https://alljapanesealltheti.me/blog/shopping-japanese-online-stores-from-abroad/index.html",
+      "file": "articles/125-shopping-japanese-online-stores-from-abroad.html"
+    },
+    {
+      "slug": "podcasts-simulate-real-japanese-friends",
+      "source": "https://alljapanesealltheti.me/blog/podcasts-simulate-real-japanese-friends/index.html",
+      "file": "articles/126-podcasts-simulate-real-japanese-friends.html"
+    },
+    {
+      "slug": "tools-of-the-trade-headphones",
+      "source": "https://web.archive.org/web/20211017053905/http://www.alljapaneseallthetime.com/blog/tools-of-the-trade-headphones/",
+      "file": "articles/127-tools-of-the-trade-headphones.html"
+    },
+    {
+      "slug": "git-up-git-up-git-down-jlpt-is-the-joke-in-yo-town-why-i-hate-the-jlpt-and-why-its-a-waste-of-your-time-and-money",
+      "source": "https://web.archive.org/web/20211205150631/http://www.alljapaneseallthetime.com/blog/git-up-git-up-git-down-jlpt-is-the-joke-in-yo-town-why-i-hate-the-jlpt-and-why-its-a-waste-of-your-time-and-money/",
+      "file": "articles/128-git-up-git-up-git-down-jlpt-is-the-joke-in-yo-town-why-i-hate-the-jlpt-and-why-its-a-waste-of-your-time-and-money.html"
+    },
+    {
+      "slug": "top-10-reasons-why-expats-who-live-in-japan-dont-know-japanese",
+      "source": "https://web.archive.org/web/20220517115949/http://www.alljapaneseallthetime.com/blog/top-10-reasons-why-expats-who-live-in-japan-dont-know-japanese/",
+      "file": "articles/129-top-10-reasons-why-expats-who-live-in-japan-dont-know-japanese.html"
+    }
+  ],
+  "images": [
+    {
+      "article": "introduction-and-foreword",
+      "requested": "https://web.archive.org/web/20210422093615im_/http://www.alljapaneseallthetime.com/blog/images/kats.sun.picture.kujukuri.small.rakugaki.png",
+      "source": "https://web.archive.org/web/20190312024757im_/http://www.alljapaneseallthetime.com/blog/images/kats.sun.picture.kujukuri.small.rakugaki.png",
+      "file": "assets/images/45911df1f289601a6720.png",
+      "sha256": "6b516965fb4b81c916bb62cd7e4d9b2bb7261442c3062d84090865f4bb80bb99",
+      "alt": "Silhouetted author raising both arms, with arrows labeled “ME!!” and “THE SUN!”"
+    },
+    {
+      "article": "introduction-and-foreword",
+      "requested": "https://web.archive.org/web/20210422093615im_/http://www.alljapaneseallthetime.com/blog/images/ican.png",
+      "source": "https://web.archive.org/web/20190312024757im_/http://www.alljapaneseallthetime.com/blog/images/ican.png",
+      "file": "assets/images/985547fdeb320eb9a606.png",
+      "sha256": "947084c141ba4ed41f34b0657ccd09d231ece8af8629c3a511355d68b5ebef44",
+      "alt": "Cartoon figure with “I can!” written across its wings"
+    },
+    {
+      "article": "introduction-and-foreword",
+      "requested": "https://web.archive.org/web/20210422093615im_/http://www.alljapaneseallthetime.com/blog/images/icant.png",
+      "source": "https://web.archive.org/web/20190312024757im_/http://www.alljapaneseallthetime.com/blog/images/icant.png",
+      "file": "assets/images/8f67738e78a6d9f5680b.png",
+      "sha256": "358e1d504f7378e272b9a1dee0d65fdaf8c51216faa840b97b2e62a2fcfeadb8",
+      "alt": "Cartoon figure chained to a weight labeled “I can’t”"
+    },
+    {
+      "article": "about",
+      "requested": "https://web.archive.org/web/20220404085718im_/http://www.alljapaneseallthetime.com/blog/images/aboutpage/rotate.php",
+      "source": "https://web.archive.org/web/20220409014558im_/http://www.alljapaneseallthetime.com/blog/images/aboutpage/rotate.php",
+      "file": "assets/images/cb2e6d2e9660eadb42dd.jpg",
+      "sha256": "9c790c97d9dcbb5ff3f8b3a2347262ba04e3dfb028497915e1c3d31c6259aed3",
+      "alt": "Khatzumoto in an orange jacket by a window"
+    },
+    {
+      "article": "overview-page",
+      "requested": "https://web.archive.org/web/20220103082545im_/http://www.alljapaneseallthetime.com/blog/images/phase.chart.png",
+      "source": "https://web.archive.org/web/20220103083332im_/http://www.alljapaneseallthetime.com/blog/images/phase.chart.png",
+      "file": "assets/images/a576172bc3b4f24db8e3.png",
+      "sha256": "a8b9278df3fe1a9373055e6f4d00b5acddd39978ea7ba6c92907576300634f60",
+      "alt": "Timeline showing ongoing immersion and spaced repetition alongside kanji, kana, and sentence mining"
+    },
+    {
+      "article": "comfort-zone-growth-zone-panic-zone",
+      "requested": "https://web.archive.org/web/20220128021231im_/http://www.alljapaneseallthetime.com/blog/images/zones1.png",
+      "source": "https://web.archive.org/web/20220128021528im_/http://www.alljapaneseallthetime.com/blog/images/zones1.png",
+      "file": "assets/images/6f72021c23eddcdc6edc.png",
+      "sha256": "5e8c7f230468eb010bf6ae6779bdd16767ddf637e3d2577859fdea2abd625101",
+      "alt": "A thin growth zone separates the inner comfort zone from the outer panic zone"
+    },
+    {
+      "article": "comfort-zone-growth-zone-panic-zone",
+      "requested": "https://web.archive.org/web/20220128021231im_/http://www.alljapaneseallthetime.com/blog/images/zones2.png",
+      "source": "https://web.archive.org/web/20220128021546im_/http://www.alljapaneseallthetime.com/blog/images/zones2.png",
+      "file": "assets/images/392f6c67dee582d36aa9.png",
+      "sha256": "c694e191166c9cf360116256b7acf678f7eb622a345a87d362a5df2183d15450",
+      "alt": "The zones relabeled from center outward as boredom, enjoyment, and panic"
+    },
+    {
+      "article": "comfort-zone-growth-zone-panic-zone",
+      "requested": "https://web.archive.org/web/20220128021231im_/http://www.alljapaneseallthetime.com/blog/images/scales.png",
+      "source": "https://web.archive.org/web/20220128021649im_/http://www.alljapaneseallthetime.com/blog/images/scales.png",
+      "file": "assets/images/da0b023b840c82d2718f.png",
+      "sha256": "7aa6377b16a28974dca1c051daa927b1aa033caafbc54909859e12b0eef7086b",
+      "alt": "A balance scale illustrates how situational goals make the desired action more likely"
+    },
+    {
+      "article": "potheads-planners-and-players",
+      "requested": "https://web.archive.org/web/20220308100225im_/http://www.alljapaneseallthetime.com/blog/images/ac1.png",
+      "source": "https://web.archive.org/web/20220308100343im_/http://www.alljapaneseallthetime.com/blog/images/ac1.png",
+      "file": "assets/images/f1fccc0d46b0b8bdc51c.png",
+      "sha256": "88b0f254377b770c7681eb7a3b6d569ef83ec837e2ce282dbeac4b31ff23cecb",
+      "alt": "Pothead model: a goal without a path"
+    },
+    {
+      "article": "potheads-planners-and-players",
+      "requested": "https://web.archive.org/web/20220308100225im_/http://www.alljapaneseallthetime.com/blog/images/ac2.png",
+      "source": "https://web.archive.org/web/20220308100339im_/http://www.alljapaneseallthetime.com/blog/images/ac2.png",
+      "file": "assets/images/29a7153a1ffed0fedb09.png",
+      "sha256": "38447c4ae6a75045a1ffbfd5e4a678cb966a65ce7d79314df36b9121c872a998",
+      "alt": "Planner model: a smooth, rigid path to the goal"
+    },
+    {
+      "article": "potheads-planners-and-players",
+      "requested": "https://web.archive.org/web/20220308100225im_/http://www.alljapaneseallthetime.com/blog/images/ac3.png",
+      "source": "https://web.archive.org/web/20220308100340im_/http://www.alljapaneseallthetime.com/blog/images/ac3.png",
+      "file": "assets/images/2de1d7e7db1efa651be6.png",
+      "sha256": "4d8fc9767d0ffea9496929cc9295189ce0f21f6e871be649ebfee079fbdb8a3b",
+      "alt": "Player model: individual choices form a trend without a fixed line"
+    },
+    {
+      "article": "potheads-planners-and-players",
+      "requested": "https://web.archive.org/web/20220308100225im_/http://www.alljapaneseallthetime.com/blog/images/ac4.png",
+      "source": "https://web.archive.org/web/20220308100348im_/http://www.alljapaneseallthetime.com/blog/images/ac4.png",
+      "file": "assets/images/ce53d6d9f33b92334b40.png",
+      "sha256": "d95fc2cbf5db20240fb7694c54491d621a2ebae403f9146342ce59afe114970d",
+      "alt": "The player’s path is made of dots, not a line"
+    },
+    {
+      "article": "boiling-water",
+      "requested": "https://web.archive.org/web/20211205141957im_/http://www.alljapaneseallthetime.com/blog/images/sanpo.jpg",
+      "source": "https://web.archive.org/web/20230607232505im_/http://www.alljapaneseallthetime.com/blog/images/sanpo.jpg",
+      "file": "assets/images/632a0098dbec6edabdc0.jpg",
+      "sha256": "9e7026a2717d30ab9e7f6d9a7e7400353dde7598ee62f62fec447208c5e4e71e",
+      "alt": "Picture from that walk where the boiling idea came"
+    },
+    {
+      "article": "time-management-2-the-stuff-i-forgot-to-say-last-time",
+      "requested": "https://web.archive.org/web/20210626154126im_/http://www.alljapaneseallthetime.com/blog/images/mindmap1.jpg",
+      "source": "https://web.archive.org/web/20210308233441im_/http://www.alljapaneseallthetime.com/blog/images/mindmap1.jpg",
+      "file": "assets/images/b5a233cd7d0affa1406d.jpg",
+      "sha256": "abaab8ff5344897ce5fb1dc7c908e0b341cbc637acb348876cceb8ac23dc0a62",
+      "alt": "The High Middle Ages in Europe"
+    },
+    {
+      "article": "time-management-2-the-stuff-i-forgot-to-say-last-time",
+      "requested": "https://web.archive.org/web/20210626154126im_/http://www.alljapaneseallthetime.com/blog/images/mindmap2.jpg",
+      "source": "https://web.archive.org/web/20210308233441im_/http://www.alljapaneseallthetime.com/blog/images/mindmap2.jpg",
+      "file": "assets/images/67ff9a6674a7c70bfbac.jpg",
+      "sha256": "ea09cdb31640e890cee0d76059324611d8b5c53a2fa0ae849c8b33116377ed7f",
+      "alt": "Medieval Europe"
+    },
+    {
+      "article": "intermediate-goals-mini-dreams",
+      "requested": "https://web.archive.org/web/20211103010435im_/http://www.alljapaneseallthetime.com/blog/images/intermediategoals.png",
+      "source": "https://web.archive.org/web/20211103010904im_/http://www.alljapaneseallthetime.com/blog/images/intermediategoals.png",
+      "file": "assets/images/60e38134ec9a14d9d281.png",
+      "sha256": "ed8e486108e8953f632501961f10d8f208b4568b66410b49f51ecd0af665ea44",
+      "alt": ""
+    },
+    {
+      "article": "little-and-often",
+      "requested": "https://web.archive.org/web/20220131000523im_/http://www.alljapaneseallthetime.com/blog/images/littleoften1.png",
+      "source": "https://web.archive.org/web/20210308233442im_/http://www.alljapaneseallthetime.com/blog/images/littleoften1.png",
+      "file": "assets/images/cd6d9f6000ede1bcea3f.png",
+      "sha256": "a399e62f1fdcc9d7475bccc96a25266c20543107486cfdd591e32a7ad14a2f88",
+      "alt": "Little and Often"
+    },
+    {
+      "article": "little-and-often",
+      "requested": "https://web.archive.org/web/20220131000523im_/http://www.alljapaneseallthetime.com/blog/images/littleoften2.png",
+      "source": "https://web.archive.org/web/20210308233442im_/http://www.alljapaneseallthetime.com/blog/images/littleoften2.png",
+      "file": "assets/images/1048975baef01c8c3627.png",
+      "sha256": "6e7efd165d5ff1a630ac0d45270cc37e9924c48b242146af7a2bac219bd12bed",
+      "alt": "Little and Often"
+    },
+    {
+      "article": "why-you-should-keep-listening-even-if-you-dont-understand",
+      "requested": "https://web.archive.org/web/20220520143506im_/http://www.alljapaneseallthetime.com/blog/images/brainskillz.png",
+      "source": "https://web.archive.org/web/20220711200635im_/http://www.alljapaneseallthetime.com/blog/images/brainskillz.png",
+      "file": "assets/images/4cdf15320319f90a0e9d.png",
+      "sha256": "e9b1909ae9bdab507bbe0ba17fa5320443edde85201efa08fde86ed52c377a50",
+      "alt": "Brain with Mad Skillz"
+    },
+    {
+      "article": "you-dont-have-a-foreign-language-problem-you-have-an-adult-literacy-problem",
+      "requested": "https://alljapanesealltheti.me/blog/images/kitten.jpg",
+      "source": "https://alljapanesealltheti.me/blog/images/kitten.jpg",
+      "file": "assets/images/fc17c0b08000c21d1fd1.jpg",
+      "sha256": "3c50de25b181d8d7a41b82434ae7f5706d13465c89c3297ac8a1ecb4db3c4158",
+      "alt": "Kitten!"
+    },
+    {
+      "article": "you-dont-have-a-foreign-language-problem-you-have-an-adult-literacy-problem",
+      "requested": "https://alljapanesealltheti.me/blog/images/WritingSystemsOfTheWorld_ja3.png",
+      "source": "https://alljapanesealltheti.me/blog/images/WritingSystemsOfTheWorld_ja3.png",
+      "file": "assets/images/a5a0ce0d96b4e8ffb0a4.png",
+      "sha256": "735a7e3be8cb8ff8c853023c2057883ac00d9da7ac9a0adb6db4863eab461b5f",
+      "alt": "Current Map of Writing Systems of the World"
+    },
+    {
+      "article": "one-kanji-poster-to-rule-them-all-one-kanji-poster-to-bind-them-one-kanji-poster-to-view-them-all-and-into-the-mind-grind-them",
+      "requested": "https://alljapanesealltheti.me/blog/images/kanjiposter.steps.png",
+      "source": "https://alljapanesealltheti.me/blog/images/kanjiposter.steps.png",
+      "file": "assets/images/cd79765714f7ca1be426.png",
+      "sha256": "5dc20949462cb4dc0c00c4210001f762f75e58fdb92e3bd494c7e721283d23c4",
+      "alt": ""
+    },
+    {
+      "article": "grammar-does-not-exist-2",
+      "requested": "https://alljapanesealltheti.me/blog/images/unmitigated.gall.png",
+      "source": "https://alljapanesealltheti.me/blog/images/unmitigated.gall.png",
+      "file": "assets/images/c555b1a2b10f1e0f0d64.png",
+      "sha256": "3c572999100a5da28f3e889084e1f2a5d9c56f95ea31f03a30395bbf02b5fcc2",
+      "alt": "Unmitigated Gall and its Effects"
+    },
+    {
+      "article": "10000-sentences-where",
+      "requested": "https://ec2.images-amazon.com/images/P/0198601972.01._SCLZZZZZZZ_SL160_.jpg",
+      "source": "https://web.archive.org/web/20191227035136im_/http://ec2.images-amazon.com/images/P/0198601972.01._SCLZZZZZZZ_SL160_.jpg",
+      "file": "assets/images/db8b4ac6e29f19351240.jpg",
+      "sha256": "f6983669f0917d89691a90ad7f06162b39816b5a57c4ee625821a82eff548c1a",
+      "alt": ""
+    },
+    {
+      "article": "10000-sentences-where",
+      "requested": "https://ec1.images-amazon.com/images/P/4770027818.01._SCLZZZZZZZ_SL160_.jpg",
+      "source": "https://images-na.ssl-images-amazon.com/images/P/4770027818.01._SCLZZZZZZZ_SL160_.jpg",
+      "file": "assets/images/27cda7134f5ba697c72b.jpg",
+      "sha256": "9c246c54a419e155a2f84d8e69f1427ed0af97494170a5bcb3953a225775eb0b",
+      "alt": ""
+    },
+    {
+      "article": "i-just-dont-feel-like-doing-sentence-reps-any-more-dude",
+      "requested": "https://web.archive.org/web/20220519150935im_/http://www.alljapaneseallthetime.com/blog/wp-includes/images/smilies/icon_smile.gif",
+      "source": "https://alljapanesealltheti.me/blog/wp-includes/images/smilies/icon_smile.gif",
+      "file": "assets/images/ac22fb8bd5277c9fcd9b.gif",
+      "sha256": "78514ff3c497eb7fbb13e8073319a4b7d07aaa2971afe6b1cf02a30c5615298c",
+      "alt": ":)"
+    },
+    {
+      "article": "critical-frequency-a-brand-new-way-of-looking-at-language-exposure",
+      "requested": "https://alljapanesealltheti.me/blog/data/contactdiagram-e1287576768900.png",
+      "source": "https://alljapanesealltheti.me/blog/data/contactdiagram-e1287576768900.png",
+      "file": "assets/images/2a5aba1c71af8b6cc8c1.png",
+      "sha256": "632989687eb085873436563e857c9acd137002cb328825ba36cf6ec9fb7473bb",
+      "alt": "contactdiagram"
+    },
+    {
+      "article": "how-do-i-learn-500-languages-at-once",
+      "requested": "https://web.archive.org/web/20220330054023im_/http://www.alljapaneseallthetime.com/blog/images/havecake.png",
+      "source": "https://alljapanesealltheti.me/blog/images/havecake.png",
+      "file": "assets/images/c2f2e941844da4826d20.png",
+      "sha256": "859d07976ae0804951a1aad85cf76252e7f1cc5a4b69ea088f9f2b9b33a7518f",
+      "alt": "Having your cake and eating it, too"
+    },
+    {
+      "article": "how-do-i-learn-500-languages-at-once",
+      "requested": "https://web.archive.org/web/20220330054023im_/http://www.alljapaneseallthetime.com/blog/images/tsg.png",
+      "source": "https://alljapanesealltheti.me/blog/images/tsg.png",
+      "file": "assets/images/32ad83592b841a74e153.png",
+      "sha256": "0b3be66ed68a1b00d89fe242be23dea9a997c92681985601c5b4e6573ff76dfc",
+      "alt": "Time Scope Quality Triangle"
+    },
+    {
+      "article": "faqs-frequently-asked-questions",
+      "requested": "https://alljapanesealltheti.me/blog/images/RTFM.jpg",
+      "source": "https://alljapanesealltheti.me/blog/images/RTFM.jpg",
+      "file": "assets/images/830ebb3640e88182d6a6.jpg",
+      "sha256": "5ac055e2c8408d38fb7088f78fbc4ac94fb8dde2470c80bceaede39d91521a6b",
+      "alt": "RTFM"
+    },
+    {
+      "article": "top-10-best-japanese-comedians",
+      "requested": "https://alljapanesealltheti.me/blog/images/ameagari.kesshitai3.png",
+      "source": "https://alljapanesealltheti.me/blog/images/ameagari.kesshitai3.png",
+      "file": "assets/images/f44c0672e371896b5158.png",
+      "sha256": "20479442c75d56314d2db15b79bd623372ab9c63f43e0e9e8fea6e44eb0c2ab7",
+      "alt": "The look that Miyasako gets on his face when he's about to tell a joke"
+    },
+    {
+      "article": "saying-yes-to-yesasia-free-worldwide-shipping-paypal-wide-selection-smiles",
+      "requested": "https://web.archive.org/web/20220517114209im_/http://www.alljapaneseallthetime.com/blog/images/magoandkenji.jpg",
+      "source": "https://alljapanesealltheti.me/blog/images/magoandkenji.jpg",
+      "file": "assets/images/f1c064bc29b702a6c31c.jpg",
+      "sha256": "35609948d7e5976814e86706c1fdba2cd7725f3d46ac7549ecdd545cb7cab6c8",
+      "alt": "Mago and Kenji Want Food"
+    }
+  ]
+}
